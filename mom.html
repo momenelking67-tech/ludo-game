@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ludo 6 Players - Houses Only</title>
+  <style>
+    body {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      background:#0b3d91;
+    }
+    svg { width:600px; height:600px; }
+    .home { stroke:black; stroke-width:2; }
+    .yellow{fill:#FFD700;} 
+    .green{fill:#228B22;} 
+    .red{fill:#DC143C;} 
+    .blue{fill:#1E90FF;} 
+    .orange{fill:#FF8C00;} 
+    .purple{fill:#BA55D3;}
+    .piece{fill:white; stroke:black; stroke-width:1;}
+  </style>
+</head>
+<body>
+<svg viewBox="-300 -300 600 600">
+  <!-- المثلثات (بيوت اللاعبين) -->
+  <polygon class="home yellow" points=" -80,-280 80,-280 0,-200"/>
+  <polygon class="home green" points="200,-200 280,-80 120,-120"/>
+  <polygon class="home orange" points="280,80 200,200 120,120"/>
+  <polygon class="home purple" points="-80,280 80,280 0,200"/>
+  <polygon class="home blue" points="-200,200 -280,80 -120,120"/>
+  <polygon class="home red" points="-280,-80 -200,-200 -120,-120"/>
+
+  <!-- القطع داخل المثلثات -->
+  <!-- أصفر -->
+  <circle class="piece yellow" cx="-30" cy="-260" r="10"/>
+  <circle class="piece yellow" cx="30" cy="-260" r="10"/>
+  <circle class="piece yellow" cx="0" cy="-240" r="10"/>
+  <circle class="piece yellow" cx="0" cy="-220" r="10"/>
+
+  <!-- أخضر -->
+  <circle class="piece green" cx="230" cy="-160" r="10"/>
+  <circle class="piece green" cx="260" cy="-120" r="10"/>
+  <circle class="piece green" cx="210" cy="-140" r="10"/>
+  <circle class="piece green" cx="240" cy="-100" r="10"/>
+
+  <!-- برتقالي -->
+  <circle class="piece orange" cx="230" cy="160" r="10"/>
+  <circle class="piece orange" cx="260" cy="120" r="10"/>
+  <circle class="piece orange" cx="210" cy="140" r="10"/>
+  <circle class="piece orange" cx="240" cy="100" r="10"/>
+
+  <!-- بنفسجي -->
+  <circle class="piece purple" cx="-30" cy="260" r="10"/>
+  <circle class="piece purple" cx="30" cy="260" r="10"/>
+  <circle class="piece purple" cx="0" cy="240" r="10"/>
+  <circle class="piece purple" cx="0" cy="220" r="10"/>
+
+  <!-- أزرق -->
+  <circle class="piece blue" cx="-230" cy="160" r="10"/>
+  <circle class="piece blue" cx="-260" cy="120" r="10"/>
+  <circle class="piece blue" cx="-210" cy="140" r="10"/>
+  <circle class="piece blue" cx="-240" cy="100" r="10"/>
+
+  <!-- أحمر -->
+  <circle class="piece red" cx="-230" cy="-160" r="10"/>
+  <circle class="piece red" cx="-260" cy="-120" r="10"/>
+  <circle class="piece red" cx="-210" cy="-140" r="10"/>
+  <circle class="piece red" cx="-240" cy="-100" r="10"/>
+</svg>
+</body>
+</html>
